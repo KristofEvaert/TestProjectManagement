@@ -1,0 +1,6 @@
+@PmTool.Api_HostAddress = http://localhost:5197
+
+GET {{PmTool.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
